@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" , href="style.css">
+    <title>Calculate</title>
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="calculate">
+            <div class="result-box" id="result-box">
+                <button class="btn-f" id="btn-f">F</button>
+                <span id="result-text">0</span>
+            </div>
+            <div class="buttons-grid">
+                <div class="advanced-panel hidden" id="advanced-panel">
+                    <div class="buttons-row">
+                        <button class="btn func res" id="btn-sqrt">√</button>
+                    </div>
+                    <div class="buttons-row">
+                        <button class="btn func res" id="btn-square">^2</button>
+                    </div>
+                    <div class="buttons-row">
+                        <button class="btn func res" id="btn-cube">^3</button>
+                    </div>
+                    <div class="buttons-row">
+                        <button class="btn func res" id="btn-fact">!</button>
+                    </div>
+                    <div class="buttons-row">
+                        <button class="btn num" id="btn-zero-3">000</button>
+                    </div>
+                </div>
+                <div class="buttons-grid-standart">
+                    <div class="buttons-row">
+                        <button class="btn func rem" id="btn-all-clear">C</button>
+                        <button class="btn func" id="btn-division">/</button>
+                        <button class="btn func" id="btn-multiplication">*</button>
+                        <button class="btn func rem" id="btn-backspace">⇦</button>
+                    </div>
+                    <div class="buttons-row">
+                        <button class="btn num" id="btn-7">7</button>
+                        <button class="btn num" id="btn-8">8</button>
+                        <button class="btn num" id="btn-9">9</button>
+                        <button class="btn func" id="btn-plus">+</button>
+                    </div>
+                    <div class="buttons-row">
+                        <button class="btn num" id="btn-4">4</button>
+                        <button class="btn num" id="btn-5">5</button>
+                        <button class="btn num" id="btn-6">6</button>
+                        <button class="btn func" id="btn-minus">-</button>
+                    </div>
+                    <div class="buttons-grid-low">
+                        <div class="buttons-grid-low-block">
+                            <div class="buttons-row">
+                                <button class="btn num" id="btn-1">1</button>
+                                <button class="btn num" id="btn-2">2</button>
+                                <button class="btn num" id="btn-3">3</button>
+                            </div>
+                            <div class="buttons-row">
+                                <button class="btn func res" id="btn-procent">%</button>
+                                <button class="btn num" id="btn-0">0</button>
+                                <button class="btn num" id="btn-point">.</button>
+                            </div>
+                        </div>
+                        <button class="btn func res equals" id="btn-equals">=</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="history">
+            <h3 class="history-heading">История вычислений</h3>
+            <ul class="history-list" id="history-list">
+                <li class="hello-text" id="hello-text">Добро пожаловать!</li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

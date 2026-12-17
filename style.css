@@ -1,0 +1,164 @@
+:root {
+    /* main-border-radius */
+    --mbr: 5px;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #171717;
+    font-family: Arial;
+}
+
+.main-container {
+    display: flex;
+    background: #333;
+    padding: 20px;
+    border-radius: var(--mbr);
+}
+
+.calculate {
+    padding-right: 20px;
+    border-right: 1px solid #555;
+    color: #fff;
+}
+
+.result-box {
+    height: 50px;
+    border-radius: var(--mbr);
+    margin: 0px 5px 15px 5px;
+    padding: 0 10px;
+    background: #666;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.btn-f {
+    background-color: #444;
+    color: #fff;
+    border: 2px solid #444;
+    border-radius: var(--mbr);
+    padding: 2px 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.buttons-grid {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+.buttons-grid-standart {
+    display: flex;
+    flex-direction: column;
+}
+
+.buttons-grid-low {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.buttons-grid-low-block {
+    display: flex;
+    flex-direction: column;
+}
+
+.buttons-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.btn {
+    width: 50px;
+    height: 35px;
+
+    box-shadow: none;
+    border: 2px solid #333;
+    border-radius: var(--mbr);
+
+    margin-inline: 5px;
+    padding: 0;
+
+    cursor: pointer;
+}
+
+.func {
+    background: #b76b0e;
+    color: #fff;
+}
+
+.func:active {
+    background: #6d4009;
+    color: #fff;
+}
+
+.num {
+    background: #949494;
+    color: #fff;
+}
+
+.num:active {
+    background: #555555;
+    color: #fff;
+}
+
+.equals {
+    height: 75px;
+}
+
+.advanced-panel {
+    flex-direction: column;
+}
+
+.advanced-panel.hidden {
+    display: none;
+}
+
+.history {
+    padding-left: 20px;
+    border-left: 1px solid #555;
+    color: #fff;
+}
+
+.history-list {
+
+    list-style: none;
+    padding: 0;
+    width: 200px;
+    height: 200px;
+
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #ff9f0a #333;
+}
+
+.history-item {
+    background: #666;
+    border-radius: var(--mbr);
+    margin: 5px;
+    padding: 5px;
+}
+
+.history-expr {
+    text-align: right;
+    font-size: 10px;
+    color: #cacaca;
+}
+
+.history-res {
+    text-align: right;
+    font-size: 16px;
+    color: #fff;
+}
