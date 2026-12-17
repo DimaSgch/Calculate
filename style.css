@@ -136,15 +136,24 @@ body {
 
     list-style: none;
     padding: 0;
-    width: 200px;
     height: 200px;
 
     overflow-y: auto;
+    overflow-x: hidden;
     scrollbar-width: thin;
+    scrollbar-gutter: stable both-edges;
     scrollbar-color: #ff9f0a #333;
 }
 
+.history-heading,
+.history-hello {
+    width: 240px;
+    text-align: center;
+}
+
 .history-item {
+    width: 220px;
+
     background: #666;
     border-radius: var(--mbr);
     margin: 5px;
